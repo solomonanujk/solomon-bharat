@@ -1383,14 +1383,3 @@ model BulkReply {
   @@index([readByAdminAt])
   @@map("bulk_replies")
 }
-
-/// A visitor who requested the catalog from the homepage — name + phone captured before the Drive link opens.
-model CatalogLead {
-  id        String   @id @default(uuid())
-  name      String
-  phone     String
-  createdAt DateTime @default(now())
-
-  @@index([createdAt])
-  @@map("catalog_leads")
-}

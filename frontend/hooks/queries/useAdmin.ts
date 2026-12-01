@@ -187,19 +187,3 @@ export function usePromoteToAdmin() {
     onError: (err) => toast.error(getApiError(err)),
   })
 }
-
-// ─── Catalog leads ─────────────────────────────────────────────────────────────
-
-export interface CatalogLead {
-  id: string
-  name: string
-  phone: string
-  createdAt: string
-}
-
-export function useCatalogLeads(params: { page: number; limit: number }) {
-  return useQuery<PaginatedResult<CatalogLead>>({
-    queryKey: ['catalog-leads', params],
-    queryFn: async () => toPaginated<CatalogLead>(await api.get('/catalog-leads', { params })),
-  })
-}

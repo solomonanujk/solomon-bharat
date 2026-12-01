@@ -22,7 +22,6 @@ import {
   ScrollText,
   MessageCircle,
   Megaphone,
-  BookOpen,
 } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import { useAuthStore } from '@/lib/store/useAuthStore'
@@ -68,7 +67,6 @@ function useNavGroups(): NavGroup[] {
       label: 'Operations',
       items: [
         { href: '/admin/bulk-messages', label: 'Bulk Messages', icon: Megaphone, badge: bulk?.unreadReplies || null },
-        { href: '/admin/catalog-leads', label: 'Catalog Leads', icon: BookOpen },
         { href: '/admin/orders', label: 'Orders', icon: ShoppingCart },
         { href: '/admin/rfqs', label: 'Custom Requirements', icon: MessageSquareQuote, badge: stats?.newRfqs ?? null },
         { href: '/admin/payouts', label: 'Payouts', icon: CreditCard },
