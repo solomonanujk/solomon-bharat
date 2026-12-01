@@ -19,6 +19,7 @@ import { rfqsRouter } from '../modules/rfqs/rfqs.routes';
 import { privateSuppliersRouter } from '../modules/private-suppliers/private-suppliers.controller';
 import { whatsAppRouter } from '../modules/whatsapp/whatsapp.routes';
 import { bulkMessagesRouter } from '../modules/bulk-messages/bulk-messages.routes';
+import { catalogLeadsRouter } from '../modules/catalog-leads/catalog-leads.routes';
 
 export const apiRouter = Router();
 
@@ -57,3 +58,4 @@ apiRouter.use('/rfqs', rfqsRouter);
 apiRouter.use('/guide', guideRouter);
 apiRouter.use('/private-suppliers', privateSuppliersRouter);
 apiRouter.use('/whatsapp', whatsAppRouter);
+apiRouter.use('/catalog-leads', catalogLeadsRouter);
